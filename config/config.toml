@@ -2,6 +2,7 @@
 builtin = "history-watch"
 
 [tools]
+bun = "latest"
 node = "latest"
 npm = "latest"
 pnpm = "latest"
