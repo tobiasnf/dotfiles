@@ -4,6 +4,7 @@ builtin = "history-watch"
 [tools]
 node = "latest"
 npm = "latest"
+pnpm = "latest"
 python = "latest"
 
 [dotfiles]
