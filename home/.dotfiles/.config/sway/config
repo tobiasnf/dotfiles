@@ -124,8 +124,8 @@ bindsym $mod+Shift+0 move container to workspace number 10
 # You can "split" the current object of your focus with
 # $mod+b or $mod+v, for horizontal and vertical splits
 # respectively.
-# bindsym $mod+b splith
-# bindsym $mod+v splitv
+bindsym $mod+b splith
+bindsym $mod+v splitv
 # Switch the current container between different layout styles
 # bindsym $mod+s layout stacking
 # bindsym $mod+w layout tabbed
@@ -207,6 +207,8 @@ for_window [app_id="blueman-manager"]   floating enable, resize set 70 ppt 80 pp
 for_window [class="Pinentry-gtk"]       floating enable, resize set 30 ppt 20 ppt
 
 for_window [title="Game in progress"]   floating enable, move container to workspace number 1
+
+default_orientation horizontal
 
 # Waybar
 bar {
